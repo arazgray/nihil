@@ -10,6 +10,8 @@ A classic WordPress journal with an autumn woodland masthead, muted grays, and w
 
 Download the repository ZIP. In WordPress, go to **Appearance → Themes → Add New → Upload Theme**, then activate **Nihil**. The theme was tested with WordPress 7.2 and PHP 8.5 and requires PHP 8.2 or later.
 
+If you are replacing an older installation, back up the site and keep the existing theme folder name. WordPress uses it to associate saved theme settings and menu assignments with the theme.
+
 Set the site name, tagline, logo, and site icon in WordPress. The original woodland artwork is included. Set a site logo if you want one, and put any extra widgets in the **Footer** area.
 
 Posts support categories, tags, featured images, and threaded comments. Use the block editor or the classic editor. If another plugin handles descriptions, you can disable the theme’s meta description with the `nihil_meta_description` filter.
