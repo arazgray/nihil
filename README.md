@@ -1,35 +1,26 @@
 # Nihil
+Nihil is a free, light, modern, responsive and Open-Source wordpress theme
 
-A classic WordPress journal with an autumn woodland masthead, muted grays, and white article panels.
+![Screenshot](screenshot.png)
 
-![Nihil with its autumn forest banner, dark navigation, and gray article heading](docs/home.png)
+## How to Download
+This is a old-school project and still have some bugs, Use it by your own risk or if you're a developer and can fix this bugs by yourself.
 
-[Mobile home page](docs/mobile.png) · [Mobile article and comments](docs/post-mobile.png)
+Checkout releases page https://github.com/arazgholami/nihil/releases
 
-## Setup
+## Contribution
+Any contribution are welcome.
 
-Download the repository ZIP. In WordPress, go to **Appearance → Themes → Add New → Upload Theme**, then activate **Nihil**. The theme was tested with WordPress 7.2 and PHP 8.5 and requires PHP 8.2 or later.
+## Authors
+Araz Gholami <https://arazgholami.com>
 
-If you are replacing an older installation, back up the site and keep the existing theme folder name. WordPress uses it to associate saved theme settings and menu assignments with the theme.
+## License
+Nihil is licensed under The MIT License. Which means that you can use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the final products. But you always need to state that Araz Gholami is the original author of this theme.
 
-Set the site name, tagline, logo, and site icon in WordPress. The original woodland artwork is included. Set a site logo if you want one, and put any extra widgets in the **Footer** area.
+## Contact
+Araz Gholami contact@arazgholami.com 
 
-Posts support categories, tags, featured images, and threaded comments. Use the block editor or the classic editor. If another plugin handles descriptions, you can disable the theme’s meta description with the `nihil_meta_description` filter.
-
-## Demo
-
-Import [`demo/content.xml`](demo/content.xml) on a test site with **Tools → Import → WordPress**. Set the home page to **Your latest posts** and assign the sample pages to your primary menu.
-
-## Languages
-
-Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. The theme follows the site’s reading direction and translates interface labels. To add a language, start with [`languages/nihil.pot`](languages/nihil.pot). Translate your menu labels and content in WordPress.
-
-## About this theme
-
-The old theme’s newsletter markup and social profile links are gone. Add your own feed, links, or subscription widget where you want them.
-
-[Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [MIT](LICENSE)
-
-## More themes by Araz Gray
-
-[Rebellion](https://github.com/arazgray/rebellion) · [Tips](https://github.com/arazgray/tips) · [Grayboy](https://github.com/arazgray/grayboy) · [Lightboard](https://github.com/arazgray/lightboard) · [DoNext](https://github.com/arazgray/donext) · [Notepad](https://github.com/arazgray/notepad) · [ClassicWeb](https://github.com/arazgray/classicweb)
+## Changelogs
+### v0.1
+- Minimal, Moden and Responsive Layout
+- Minimum size & minimum HTTP request
