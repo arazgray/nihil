@@ -1,0 +1,96 @@
+# Copyright (C) 2026 Araz Gray
+# This file is distributed under the MIT.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-16T21:36:49+00:00\n"
+"Project-Id-Version: Nihil 3.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/nihil\n"
+"X-Domain: nihil\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Nihil"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://github.com/arazgray/nihil"
+msgstr ""
+
+#. Description of the theme
+#: style.css:7
+msgid "A quiet journal with an autumn woodland header, a muted page, and generous white article panels."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://arazgray.com/"
+msgstr ""
+
+#: comments.php:12
+#: comments.php:14
+msgid "Comments"
+msgstr "دیدگاه‌ها"
+
+#: entry.php:11
+msgid "Untitled"
+msgstr "بدون عنوان"
+
+#: entry.php:35
+msgid "Continue reading"
+msgstr "ادامهٔ مطلب"
+
+#: footer.php:5
+msgid "RSS feed"
+msgstr "خوراک RSS"
+
+#: functions.php:24
+#: header.php:25
+msgid "Primary navigation"
+msgstr "فهرست اصلی"
+
+#: functions.php:72
+msgid "Footer"
+msgstr "پابرگ"
+
+#: header.php:10
+msgid "Skip to content"
+msgstr "رفتن به محتوا"
+
+#: header.php:27
+msgid "Home"
+msgstr "خانه"
+
+#: header.php:37
+msgid "RSS"
+msgstr "خوراک"
+
+#: header.php:40
+msgid "Categories"
+msgstr "دسته‌ها"
+
+#. translators: %s: The visitor's search term.
+#: index.php:14
+#, php-format
+msgid "Search results for: %s"
+msgstr "نتایج جست‌وجوی: %s"
+
+#: index.php:35
+msgid "Page not found"
+msgstr "صفحه پیدا نشد"
+
+#: index.php:37
+msgid "Nothing found. Try searching for something else."
+msgstr "چیزی پیدا نشد. عبارت دیگری را جست‌وجو کنید."
