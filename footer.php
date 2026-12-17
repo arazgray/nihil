@@ -3,7 +3,7 @@
                 <div class="col-md-4 pull-right">
                     <div id="wrapper">
                        <p>
-                          با وارد کردن اسم و ایمیل خودتون تو فرم زیر می‌تونید از آخرین نوشته‌های وبلاگ باخبر بشید. شاید بعضی موقع‌ها چیزهای دیگه‌ای رو هم براتون فرستادم. مطمئنا منظورم اسپم نیست <span>:)</span>
+                          <?php esc_html_e( 'Enter your name and email to hear about new posts. I might send you something else once in a while. No spam.', 'nihil' ); ?> <span dir="ltr">:)</span>
                        </p>
                        <div id="form-wrapper">
                          <form id="form" method="post" action="<?php echo esc_url( add_query_arg( 'na', 's', home_url( '/' ) ) ); ?>">
@@ -35,7 +35,10 @@
                 <div id="smile" class="pull-left"></div>
                 <p id="copyright">
                     <a href="<?php echo esc_url( home_url() ); ?>"><?php bloginfo( 'name' ); ?></a> - <?php bloginfo('description'); ?><br>
-                    کپی‌رایت &copy; <?php echo Date('Y'); ?> - نشر مطالب با ذکر نام نویسنده بلامانع است.
+                     <?php
+                     /* translators: %s: Current year. */
+                     printf( esc_html__( 'Copyright © %s. You may republish posts with credit to the author.', 'nihil' ), esc_html( wp_date( 'Y' ) ) );
+                     ?>
                 </p>
             </div>
         </footer>

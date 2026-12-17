@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-17T04:27:02+00:00\n"
-"Project-Id-Version: Nihil 3.0.1\n"
+"POT-Creation-Date: 2026-12-17T06:37:06+00:00\n"
+"Project-Id-Version: Nihil 3.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/nihil\n"
 "X-Domain: nihil\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -43,6 +43,10 @@ msgstr ""
 msgid "Your comment"
 msgstr ""
 
+#: footer.php:6
+msgid "Enter your name and email to hear about new posts. I might send you something else once in a while. No spam."
+msgstr ""
+
 #: footer.php:11
 msgid "Your Name"
 msgstr ""
@@ -59,33 +63,51 @@ msgstr ""
 msgid "Have a cup of RSS on me."
 msgstr ""
 
-#: functions.php:71
+#. translators: %s: Current year.
+#: footer.php:40
+#, php-format
+msgid "Copyright © %s. You may republish posts with credit to the author."
+msgstr ""
+
+#: functions.php:69
 msgid "Footer"
 msgstr ""
 
-#: functions.php:88
+#: functions.php:86
 msgid "Your comment is awaiting moderation."
 msgstr ""
 
-#: header.php:14
+#: header.php:12
+msgid "Close menu"
+msgstr ""
+
+#: header.php:15
 msgid "Search"
 msgstr ""
 
-#: header.php:19
+#: header.php:20
 msgid "Pages"
 msgstr ""
 
-#: header.php:20
-#: header.php:58
+#: header.php:21
+#: header.php:59
 msgid "Home"
 msgstr ""
 
-#: header.php:37
+#: header.php:38
 msgid "Categories"
 msgstr ""
 
-#: header.php:54
+#: header.php:55
 msgid "Open menu"
+msgstr ""
+
+#: header.php:81
+msgid "Facebook"
+msgstr ""
+
+#: header.php:82
+msgid "X"
 msgstr ""
 
 #: index.php:8
@@ -95,21 +117,19 @@ msgid "Continue reading"
 msgstr ""
 
 #: index.php:19
-#: page.php:11
 msgid "Newer posts"
 msgstr ""
 
-#: index.php:20
-#: page.php:12
+#: index.php:19
 msgid "Older posts"
 msgstr ""
 
-#: index.php:24
-#: page.php:16
+#: index.php:23
+#: page.php:12
 msgid "404 — Page not found."
 msgstr ""
 
-#: index.php:25
-#: page.php:17
+#: index.php:24
+#: page.php:13
 msgid "The page may be gone or the link may be wrong."
 msgstr ""

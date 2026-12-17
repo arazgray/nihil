@@ -28,12 +28,25 @@ On a test site, import one file under **Tools → Import → WordPress**: [Engli
 
 ## WordPress 7.2 changes
 
-- Restored the woodland header, avatar, and bundled Mitra font.
-- Fixed the mobile slide menu so it opens with a button and closes with Escape.
-- Removed the fixed-address mail script. The newsletter form uses the Newsletter plugin when installed and active.
-- Switched to WordPress document titles, enqueued assets, and core comment forms and replies.
+### Compatibility and original design
 
-[Restoration PR #2](https://github.com/arazgray/nihil/pull/2)
+- Restored the woodland header, avatar, and bundled Mitra font.
+- Removed the fixed-address mail script. The newsletter form uses the Newsletter plugin when installed and active.
+- Adopted WordPress document titles, site icons, feeds, versioned assets, and native comments and replies. Descriptions come from the site or current content when an SEO plugin is not providing them.
+- Kept the footer widget area and page and category navigation in their original layout.
+
+### English and Persian
+
+- Brought pagination into the article column, removed the navigation’s overflowing margins, and aligned post headings and bylines to the reading edge.
+- The mobile panel opens from the reading edge. Its close button and Escape return focus to the menu button.
+- Kept comments inside the reading column at tablet widths. Comment and newsletter labels follow the site language.
+
+### Screenshots and packaging
+
+- Added separate English and Persian WordPress imports and browser screenshots, and kept the original screenshot in `docs/`.
+- Verified both languages on WordPress 7.2 and PHP 8.5. The stylesheet header records the version, requirements, and Araz Gray’s author details; the ZIP uses the `nihil/` directory.
+
+[Restoration #2](https://github.com/arazgray/nihil/pull/2) · [Bilingual demos #3](https://github.com/arazgray/nihil/pull/3)
 
 ## Notes
 
