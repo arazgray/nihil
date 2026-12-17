@@ -1,21 +1,17 @@
 <?php
-/**
- * Native comments and reply form.
- *
- * @package Nihil
- */
-
-if ( post_password_required() || ( ! have_comments() && ! comments_open() ) ) {
-	return;
+if ( post_password_required() ) {
+    return;
 }
 ?>
-<section id="comments" class="comments" aria-label="<?php esc_attr_e( 'Comments', 'nihil' ); ?>">
-	<?php if ( have_comments() ) : ?>
-		<h2><?php esc_html_e( 'Comments', 'nihil' ); ?></h2>
-		<ol class="comment-list">
-			<?php wp_list_comments( array( 'style' => 'ol', 'short_ping' => true, 'avatar_size' => 0 ) ); ?>
-		</ol>
-		<?php the_comments_pagination(); ?>
-	<?php endif; ?>
-	<?php comment_form(); ?>
-</section>
+<div id="leave-comment" class="container">
+    <?php if ( have_comments() ) : ?>
+        <ol class="comment-list">
+            <?php wp_list_comments( array( 'avatar_size' => 0, 'callback' => 'nihil_comment' ) ); ?>
+        </ol>
+        <?php the_comments_pagination(); ?>
+    <?php endif; ?>
+    <?php comment_form( array(
+        'class_form' => 'comment-form row',
+        'comment_field' => '<p class="comment-form-comment"><label for="comment">' . esc_html__( 'Your comment', 'nihil' ) . '</label><textarea id="comment" class="form-control" name="comment" required dir="auto"></textarea></p>',
+    ) ); ?>
+</div>
