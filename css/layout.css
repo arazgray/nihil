@@ -58,5 +58,7 @@ nav #categories-wrapper #socials a { float: inline-start; }
 }
 
 @media (min-width: 992px) {
+    nav #categories-wrapper > .container { padding-left: 185px; }
+    nav #categories-wrapper ol { padding-inline-start: 0; }
     #subscription > .container > .pull-right { float: inline-start !important; }
 }
