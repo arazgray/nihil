@@ -1,0 +1,115 @@
+# Copyright (C) 2026 Araz Gray
+# This file is distributed under the MIT.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-17T04:27:02+00:00\n"
+"Project-Id-Version: Nihil 3.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/nihil\n"
+"X-Domain: nihil\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Nihil"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://github.com/arazgray/nihil"
+msgstr ""
+
+#. Description of the theme
+#: style.css:7
+msgid "The original Nihil classic WordPress theme."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://arazgray.com/"
+msgstr ""
+
+#: comments.php:15
+msgid "Your comment"
+msgstr ""
+
+#: footer.php:11
+msgid "Your Name"
+msgstr ""
+
+#: footer.php:12
+msgid "Your Email"
+msgstr ""
+
+#: footer.php:13
+msgid "Subscribe"
+msgstr ""
+
+#: footer.php:23
+msgid "Have a cup of RSS on me."
+msgstr ""
+
+#: functions.php:71
+msgid "Footer"
+msgstr ""
+
+#: functions.php:88
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: header.php:14
+msgid "Search"
+msgstr ""
+
+#: header.php:19
+msgid "Pages"
+msgstr ""
+
+#: header.php:20
+#: header.php:58
+msgid "Home"
+msgstr ""
+
+#: header.php:37
+msgid "Categories"
+msgstr ""
+
+#: header.php:54
+msgid "Open menu"
+msgstr ""
+
+#: index.php:8
+#: page.php:7
+#: single.php:8
+msgid "Continue reading"
+msgstr ""
+
+#: index.php:19
+#: page.php:11
+msgid "Newer posts"
+msgstr ""
+
+#: index.php:20
+#: page.php:12
+msgid "Older posts"
+msgstr ""
+
+#: index.php:24
+#: page.php:16
+msgid "404 — Page not found."
+msgstr ""
+
+#: index.php:25
+#: page.php:17
+msgid "The page may be gone or the link may be wrong."
+msgstr ""

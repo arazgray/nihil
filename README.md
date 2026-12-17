@@ -1,26 +1,29 @@
 # Nihil
-Nihil is a free, light, modern, responsive and Open-Source wordpress theme
 
-![Screenshot](screenshot.png)
+The original gray reading panels, woodland photo, avatar, and narrow menu bar.
 
-## How to Download
-This is a old-school project and still have some bugs, Use it by your own risk or if you're a developer and can fix this bugs by yourself.
+![Original Nihil screenshot](screenshot.png)
 
-Checkout releases page https://github.com/arazgholami/nihil/releases
+[See the restored theme running on WordPress 7.2](docs/restored.png)
 
-## Contribution
-Any contribution are welcome.
+## Install
 
-## Authors
-Araz Gholami <https://arazgholami.com>
+Upload the theme ZIP under **Appearance → Themes → Add New → Upload Theme**. When upgrading, keep the `nihil` directory name so WordPress retains the theme’s saved settings.
 
-## License
-Nihil is licensed under The MIT License. Which means that you can use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the final products. But you always need to state that Araz Gholami is the original author of this theme.
+Set the site name and tagline in **Settings → General**. Publish pages for the menu and add widgets to **Footer**. The newsletter box accepts signups when the Newsletter plugin is active.
 
-## Contact
-Araz Gholami contact@arazgholami.com 
+Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. For another language, start with [`languages/nihil.pot`](languages/nihil.pot).
 
-## Changelogs
-### v0.1
-- Minimal, Moden and Responsive Layout
-- Minimum size & minimum HTTP request
+## Demo
+
+Import [`demo/content.xml`](demo/content.xml) into a test site via **Tools → Import → WordPress**. The sample posts, pages, and comment do not change your site settings.
+
+## Notes
+
+The custom mail script has been removed. It sent to a fixed address and could not subscribe readers to a site’s list.
+
+[Araz Gray](https://arazgray.com/) · [contact@arazgray.com](mailto:contact@arazgray.com) · [License](LICENSE)
+
+## More themes by Araz Gray
+
+[Rebellion](https://github.com/arazgray/rebellion) · [Tips](https://github.com/arazgray/tips) · [Grayboy](https://github.com/arazgray/grayboy) · [Lightboard](https://github.com/arazgray/lightboard) · [DoNext](https://github.com/arazgray/donext) · [Notepad](https://github.com/arazgray/notepad) · [ClassicWeb](https://github.com/arazgray/classicweb)

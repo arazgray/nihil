@@ -1,4 +1,20 @@
-@charset "IBM437";
+/*
+Theme Name: Nihil
+Theme URI: https://github.com/arazgray/nihil
+Author: Araz Gray
+Author URI: https://arazgray.com/
+Author Email: contact@arazgray.com
+Description: The original Nihil classic WordPress theme.
+Version: 3.0.1
+Requires at least: 7.2
+Tested up to: 7.2
+Requires PHP: 8.2
+License: MIT
+License URI: https://opensource.org/license/mit
+Text Domain: nihil
+Domain Path: /languages
+Tags: blog, translation-ready, rtl-language-support
+*/@charset "IBM437";
 /*
 Theme Name: Heshzad
 Theme URI: http://alirezagholami.com/themes/heshzad
