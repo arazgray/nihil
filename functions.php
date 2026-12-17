@@ -26,12 +26,10 @@ function nihil_assets() {
     wp_enqueue_style( 'nihil', $uri . 'style.css', $dependencies, $version );
     // The original stylesheet references Mitra but its font declaration was commented out.
     wp_add_inline_style( 'nihil', '@font-face{font-family:Mitra;src:url("' . esc_url_raw( $uri . 'fonts/mitra.woff' ) . '") format("woff");font-display:swap}' );
-    if ( ! is_rtl() ) {
-        wp_add_inline_style( 'nihil', 'body{direction:ltr;text-align:left}@media(max-width:991px){nav #pages-wrapper,nav #categories-wrapper{margin-right:0}footer #smile{max-width:calc(100% - 125px)}}' );
-    }
+    wp_enqueue_style( 'nihil-layout', $uri . 'css/layout.css', array( 'nihil' ), $version );
     wp_enqueue_script( 'nihil-navigation', $uri . 'js/navigation.js', array(), $version, true );
     if ( is_child_theme() ) {
-        wp_enqueue_style( 'nihil-child', get_stylesheet_uri(), array( 'nihil' ), wp_get_theme()->get( 'Version' ) );
+        wp_enqueue_style( 'nihil-child', get_stylesheet_uri(), array( 'nihil-layout' ), wp_get_theme()->get( 'Version' ) );
     }
     if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
         wp_enqueue_script( 'comment-reply' );
@@ -81,9 +79,9 @@ add_action( 'widgets_init', 'nihil_widgets' );
 function nihil_comment( $comment, $args, $depth ) {
     ?>
     <li <?php comment_class( '', $comment ); ?> id="comment-<?php comment_ID(); ?>">
-        <div class="container">
+        <div class="comment-card">
             <h4 dir="auto"><?php echo get_comment_author_link( $comment ); ?></h4>
-            <?php comment_text( $comment ); ?>
+            <div dir="auto"><?php comment_text( $comment ); ?></div>
             <?php if ( '0' === $comment->comment_approved ) : ?>
                 <em><?php esc_html_e( 'Your comment is awaiting moderation.', 'nihil' ); ?></em>
             <?php endif; ?>

@@ -1,0 +1,62 @@
+body { direction: inherit; text-align: start; }
+
+nav #pages-wrapper { height: 48px; margin-inline: 0; }
+nav #categories-wrapper { margin-inline: 0; }
+nav #pages-wrapper > .container { position: relative; }
+nav #pages-wrapper ol { padding-inline-start: 0; }
+nav #pages-wrapper #avatar {
+    position: absolute;
+    left: 15px;
+    top: 0;
+    width: 160px;
+    margin: -3.8% 0 0;
+    z-index: 3;
+}
+nav #pages-wrapper #avatar img { display: block; float: none !important; width: 100%; margin: 0; }
+nav #categories-wrapper #socials a { float: inline-start; }
+
+#article article h2 { padding-inline: 20px; overflow-wrap: anywhere; }
+#article article .meta { float: inline-start !important; }
+#article article .more { float: inline-end !important; }
+#article article blockquote { border-inline: 5px solid #eaeaea !important; border-inline-end: 0 !important; }
+#article #navlinks { padding: 6px 20px 15px; }
+
+#leave-comment .comment-list { list-style: none; padding: 0; }
+#leave-comment .comment-card { padding: 5px 10px 10px; background: #fff; border: 1px solid #d5d5d5; margin-block-end: 5px; }
+#leave-comment .comment-list .children { list-style: none; padding-inline-start: 18px; }
+#leave-comment .comment-form { margin-inline: 0; }
+#leave-comment :is(input:not([type="checkbox"]), textarea) { max-inline-size: 100%; }
+#article #leave-comment #submit { color: #fff; background: #777; border: 0; border-radius: 5px; padding: 5px 10px; }
+
+#pageslide { inset-inline-start: 0; max-inline-size: 100%; overflow: auto; }
+#pageslide[aria-hidden="false"], #pageslide #sidebar { display: block; }
+#pageslide #close-panel { margin-block-end: 10px; }
+#pageslide ol { margin: 0 0 12px; padding-inline-start: 16px; }
+#pageslide ol li a { margin-inline: 5px 0; }
+
+:is(input, textarea, button):focus-visible { outline: 2px solid #626262 !important; outline-offset: 2px; }
+
+@media (max-width: 480px) {
+    footer #smile { width: 44px !important; margin-inline: 0 12px !important; }
+}
+
+@media (max-width: 991px) {
+    nav #pages-wrapper #avatar {
+        left: 50%;
+        width: 128px;
+        margin: 0;
+        transform: translateX(-50%);
+    }
+    nav #pages-wrapper #sidebarnav {
+        position: absolute;
+        inset-inline-start: 10px;
+        top: 53px;
+        margin: 0;
+        float: none !important;
+        z-index: 4;
+    }
+}
+
+@media (min-width: 992px) {
+    #subscription > .container > .pull-right { float: inline-start !important; }
+}

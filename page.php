@@ -7,10 +7,6 @@
                 <?php the_content('<div class="more pull-right">' . esc_html__( 'Continue reading', 'nihil' ) . '</div>'); ?>
             </article>
             <?php endwhile; ?>
-            <span id="navlinks">
-             <?php posts_nav_link(' ', __( 'Newer posts', 'nihil' ), ' '); ?><br>
-             <?php posts_nav_link(' ', ' ', __( 'Older posts', 'nihil' )); ?>
-            </span>
           <?php else : ?>
             <article class="container" id="nopost">
                   <h4><?php esc_html_e( '404 — Page not found.', 'nihil' ); ?></h4>
