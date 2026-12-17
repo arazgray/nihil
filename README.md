@@ -2,9 +2,9 @@
 
 The original gray reading panels, woodland photo, avatar, and narrow menu bar.
 
-![Original Nihil screenshot](screenshot.png)
+![Nihil running on WordPress 7.2](docs/restored.png)
 
-[See the restored theme running on WordPress 7.2](docs/restored.png)
+[Original screenshot](docs/original-screenshot.png)
 
 ## Install
 
