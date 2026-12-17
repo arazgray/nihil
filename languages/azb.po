@@ -1,0 +1,137 @@
+# Translations for nihil.
+# Distributed under the same license as nihil.
+msgid ""
+msgstr ""
+"Project-Id-Version: nihil VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-17 00:00+0000\n"
+"PO-Revision-Date: 2026-12-17 00:00+0000\n"
+"Last-Translator: Theme contributors\n"
+"Language: azb\n"
+"Language-Team: azb <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#. Author of the theme
+#: style.css:4
+msgid "Araz Gray"
+msgstr "آراز گری"
+
+#: comments.php:15
+msgid "Your comment"
+msgstr "یوْرومونوز"
+
+#: footer.php:6
+msgid ""
+"Enter your name and email to hear about new posts. I might send you something else once in "
+"a while. No spam."
+msgstr ""
+"یئنی یازؽلاردان خبر توتماق اۆچون آدؽنؽزؽ و ائیمئیل آدرئسینیزی یازؽن. آرادا باشقا بیر شئی ده"
+" گؤنده‌ره بیلرم. گره‌کسیز ائیمئیل گؤندرمیرم."
+
+#: footer.php:11
+msgid "Your Name"
+msgstr "آدؽنؽز"
+
+#: footer.php:12
+msgid "Your Email"
+msgstr "ائیمئیل آدرئسینیز"
+
+#: footer.php:13
+msgid "Subscribe"
+msgstr "آبونه اوْل"
+
+#: footer.php:23
+msgid "Have a cup of RSS on me."
+msgstr "بیر فینجان RSS ده مندن."
+
+#. translators: %s: Current year.
+#: footer.php:40
+#, python-format
+msgid "Copyright © %s. You may republish posts with credit to the author."
+msgstr "مۆلّیف حوقوقو © %s. یازارؽن آدؽنؽ گؤستریب یازؽلارؽ یئنیدن یایا بیلرسینیز."
+
+#: functions.php:72
+msgid "Footer"
+msgstr "آلت بؤلمه"
+
+#: functions.php:89
+msgid "Your comment is awaiting moderation."
+msgstr "یوْرومونوز یوْخلانماغؽ گؤزله‌ییر."
+
+#: functions/theme-language.php:35
+msgid "Select a valid theme language."
+msgstr "تئم اۆچون دۆزگون بیر دیل سئچین."
+
+#: functions/theme-language.php:43
+msgid "Theme Settings"
+msgstr "تئم آیارلارؽ"
+
+#: functions/theme-language.php:81
+msgid "Theme Language"
+msgstr "تئمین دیلی"
+
+#: functions/theme-language.php:84
+msgid "Use WordPress Site Language"
+msgstr "وردپرئس سایتینین دیلینی ایشلت"
+
+#: functions/theme-language.php:89
+msgid ""
+"Changes the public theme interface and text direction. The dashboard and your content are "
+"not changed."
+msgstr "سایتین گؤرۆنن اۆزۆنۆ و یازؽ یؤنۆنۆ دییشیر. ایداره بؤلمه‌سی و یازؽلارؽنؽز دییشمیر."
+
+#: header.php:12
+msgid "Close menu"
+msgstr "منونو باغلا"
+
+#: header.php:15
+msgid "Search"
+msgstr "آختار"
+
+#: header.php:20
+msgid "Pages"
+msgstr "صفحه‌لر"
+
+#: header.php:21 header.php:59
+msgid "Home"
+msgstr "آنا صفحه"
+
+#: header.php:38
+msgid "Categories"
+msgstr "بؤلمه‌لر"
+
+#: header.php:45
+msgid "Screenshot"
+msgstr "اکران گؤرۆنتوسو"
+
+#: header.php:55
+msgid "Open menu"
+msgstr "منونو آچ"
+
+#: header.php:81
+msgid "Facebook"
+msgstr "فئیسبوک"
+
+#: index.php:8 page.php:7 single.php:8
+msgid "Continue reading"
+msgstr "اوْخوماغا داوام ائت"
+
+#: index.php:19
+msgid "Newer posts"
+msgstr "داها یئنی یازؽلار"
+
+#: index.php:19
+msgid "Older posts"
+msgstr "داها کؤهنه یازؽلار"
+
+#: index.php:23 page.php:12
+msgid "404 — Page not found."
+msgstr "۴۰۴ — صفحه تاپؽلمادؽ."
+
+#: index.php:24 page.php:13
+msgid "The page may be gone or the link may be wrong."
+msgstr "صفحه سیلینمیش، یا باغلانتؽ یانلؽش اوْلا بیلر."

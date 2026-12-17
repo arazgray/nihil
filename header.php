@@ -42,7 +42,7 @@
      </div></div>
 
 
-        <div id="fbss"><img src="<?php echo get_template_directory_uri(); ?>/img/safe_image.jpg" alt="Screenshot"></div>
+        <div id="fbss"><img src="<?php echo get_template_directory_uri(); ?>/img/safe_image.jpg" alt="<?php esc_attr_e( 'Screenshot', 'nihil' ); ?>"></div>
         <header>
           <div class="container">
               <a href="<?php echo esc_url( home_url() ); ?>"><h1><?php bloginfo( 'name' ); ?></h1></a>

@@ -20,11 +20,13 @@ Upload the theme ZIP under **Appearance → Themes → Add New → Upload Theme*
 
 Set the site name and tagline in **Settings → General**. Publish pages for the menu and add widgets to **Footer**. The newsletter box accepts signups when the Newsletter plugin is active.
 
-Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **فارسی** under **Settings → General → Site Language**. For another language, start with [`languages/nihil.pot`](languages/nihil.pot).
+Tested on WordPress 7.2 and PHP 8.5.
+
+**Appearance → Theme Settings → Theme Language** offers English, فارسی, Türkçe, Azerbaijani, and <bdi lang="azb" dir="rtl">آذربایجان تۆرکجه‌سی</bdi>. The setting controls public-facing labels and layout direction, not the dashboard, posts, or custom menu labels. Choose **Use WordPress Site Language** to follow WordPress instead.
 
 ## Demo
 
-On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content-en.xml) or [فارسی](demo/content.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Site Language** and choose **Your latest posts** under **Settings → Reading**.
+On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content-en.xml) or [فارسی](demo/content.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Theme Language** and choose **Your latest posts** under **Settings → Reading**.
 
 ## WordPress 7.2 changes
 
