@@ -2,7 +2,15 @@
 
 The original gray reading panels, woodland photo, avatar, and narrow menu bar.
 
-![Nihil running on WordPress 7.2](docs/restored.png)
+## Screenshots
+
+### English (LTR)
+
+![Nihil in English on WordPress 7.2](docs/restored-en.png)
+
+### فارسی (RTL)
+
+![Nihil in Persian on WordPress 7.2](docs/restored.png)
 
 [Original screenshot](docs/original-screenshot.png)
 
@@ -16,7 +24,16 @@ Tested on WordPress 7.2 and PHP 8.5. Choose **English (United States)** or **ف�
 
 ## Demo
 
-Import [`demo/content.xml`](demo/content.xml) into a test site via **Tools → Import → WordPress**. The sample posts, pages, and comment do not change your site settings.
+On a test site, import one file under **Tools → Import → WordPress**: [English](demo/content-en.xml) or [فارسی](demo/content.xml). Both include sample posts, pages, categories, tags, a comment, and a menu. Set the matching **Site Language** and choose **Your latest posts** under **Settings → Reading**.
+
+## WordPress 7.2 changes
+
+- Restored the woodland header, avatar, and bundled Mitra font.
+- Fixed the mobile slide menu so it opens with a button and closes with Escape.
+- Removed the fixed-address mail script. The newsletter form uses the Newsletter plugin when installed and active.
+- Switched to WordPress document titles, enqueued assets, and core comment forms and replies.
+
+[Restoration PR #2](https://github.com/arazgray/nihil/pull/2)
 
 ## Notes
 
