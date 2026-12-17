@@ -1,6 +1,9 @@
 <?php
 defined( 'ABSPATH' ) || exit;
 
+require_once __DIR__ . '/functions/theme-language.php';
+Araz_Gray_Theme_Language::register( 'nihil', __DIR__ );
+
 function nihil_setup() {
     load_theme_textdomain( 'nihil', get_template_directory() . '/languages' );
     add_theme_support( 'title-tag' );
